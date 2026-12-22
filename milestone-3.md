@@ -19,7 +19,7 @@ These are the Milestone 3 tasks from my [milestones plan](https://github.com/asi
 | Task | Status |
 |---|---|
 | `if`/`else` to `scf.if` | Done for statements, `gen/mlir/statements.cpp` |
-| `scf.if` with yielded values for conditional expressions | Not done. `?:`, `&&` and `||` are reported as unsupported |
+| `scf.if` with yielded values for conditional expressions | Not done. `?:`, `&&` and `\|\|` are reported as unsupported |
 | `for`, `while` and `do`-`while` to `scf.for` and `scf.while` | Done. Counting loops become `scf.for`, every other loop becomes `scf.while` |
 | Nested control flow | Done. Values defined outside a region live in `memref` stack slots, so nested regions need no block arguments |
 | `scf` to `cf` to `llvm` conversion passes, validated `llvm::Module` | Done, `gen/mlir/lowering.cpp` (already started in Milestone 2) |
